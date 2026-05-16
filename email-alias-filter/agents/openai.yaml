@@ -1,0 +1,4 @@
+interface:
+  display_name: "Email Alias Filter"
+  short_description: "Design sub-mailbox filters that forward important mail."
+  default_prompt: "Use $email-alias-filter to set up a privacy-preserving sub-email workflow that filters spam and forwards important mail to my main inbox."
